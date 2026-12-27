@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Chhota Toofan — thoughtful finds for babies, kids and new mothers.">
+  <title>Chhota Toofan | Little Ones, Big Happiness</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script defer src="config.js"></script><script defer src="app.js"></script>
+</head>
+<body>
+  <div class="announcement">A LITTLE LOVE IN EVERY ORDER · COD AVAILABLE · ₹50 COD FEE</div>
+  <header class="site-header">
+    <a class="logo" href="index.html">Chhota <span>Toofan</span><small>Little Ones. Big Happiness.</small></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">☰</button>
+    <nav id="mainNav"><a href="#baby">Baby</a><a href="#kids">Kids</a><a href="#mama">New Moms</a><a href="#products">Shop All</a></nav>
+    <div class="header-actions"><a href="account.html">Account</a><a href="cart.html">Bag <b id="cartCount">0</b></a></div>
+  </header>
+  <main>
+    <section class="hero hero-video">
+      <video class="hero-background-video" autoplay muted loop playsinline preload="metadata" aria-hidden="true">
+        <source src="assets/chhotta-toofan-hero.mp4" type="video/mp4">
+      </video>
+      <div class="hero-video-shade"></div>
+      <div class="hero-copy hero-video-copy">
+        <p class="eyebrow">A LITTLE WORLD FULL OF BIG SMILES</p>
+        <h1>Little ones.<br><em>Big</em> adventures.</h1>
+        <p>Playful clothes, happy toys and everyday essentials for your little stars — all in one lovely place.</p>
+        <a class="button" href="#products">SHOP THE COLLECTION <span aria-hidden="true">→</span></a>
+        <div class="hero-note"><span>✦</span> Carefully picked with love</div>
+      </div>
+      <div class="hero-sticker" aria-label="Made for little smiles"><span>♡</span><small>MADE FOR<br>LITTLE SMILES</small></div>
+      <div class="hero-bottom-label">CHHOTTA TOOFAN · LITTLE ONES, BIG HAPPINESS</div>
+    </section>
+    <section class="trust-strip"><span>♡ Thoughtful picks</span><span>✦ Easy ordering</span><span>☼ Here for mama too</span></section>
+    <section class="section" id="collections"><div class="section-heading"><p class="eyebrow">FIND YOUR HAPPY PLACE</p><h2>Shop by collection</h2></div>
+      <div class="category-grid">
+        <a class="category-card baby" href="#products" data-category="baby"><span>🧸</span><h3>Baby & Care</h3><small>Clothes, diapers & essentials</small></a>
+        <a class="category-card kids" href="#products" data-category="kids-all"><span>🌈</span><h3>Kids Corner</h3><small>Clothes, skincare, games & toys</small></a>
+        <a class="category-card mama" href="#products" data-category="mama"><span>🌷</span><h3>Mom’s Store</h3><small>Clothes, maternity & skincare</small></a>
+      </div>
+    </section>
+    <section class="section products-section" id="products">
+      <div class="section-heading"><p class="eyebrow">A FEW CUSTOMER FAVOURITES</p><h2>Lovely little finds</h2><p>Discover playful picks for every little adventure. Sample listings are clearly marked in the project setup notes.</p></div>
+      <div class="toolbar"><input id="searchInput" type="search" placeholder="Search products…"><select id="categoryFilter"><option value="">All products</option><option value="kids-all">All Kids shopping</option><option value="kids">Kids clothing</option><option value="girls">Girls clothing</option><option value="boys">Boys clothing</option><option value="bottles">Water bottles</option><option value="toys">All toys</option><option value="games">Games</option><option value="blocks">Building blocks</option><option value="puzzles">Puzzles</option><option value="activity">Activity toys</option><option value="soft-toys">Soft toys</option><option value="baby">Baby essentials</option><option value="diapers">Diapers</option><option value="newborn-diapers">Newborn diapers</option><option value="wipes">Baby wipes</option><option value="rash-cream">Diaper rash cream</option><option value="kids-skincare">Kids skincare</option><option value="mama">All Mom shopping</option><option value="mom-clothes">Mom's clothing</option><option value="maternity-wear">Maternity & nursing wear</option><option value="mom-skincare">Mom's skincare</option><option value="personal-care">Bath & personal care</option></select></div>
+      <div id="productGrid" class="product-grid"><p>Loading products…</p></div>
+    </section>
+    <section class="story" id="mama"><div><p class="eyebrow">A NOTE FROM US</p><h2>Because growing up is a family adventure.</h2><p>Chhota Toofan brings together little wardrobe favourites and thoughtful essentials for the whole family.</p><a class="text-link" href="#products">Explore our world →</a></div><div class="story-art">🤍 🌷 🧸</div></section>
+  </main>
+  <footer><div class="logo">Chhota <span>Toofan</span><small>Little Ones. Big Happiness.</small></div><p>Baby · Kids · New Moms</p><p>© <span id="year"></span> Chhota Toofan. All rights reserved.</p></footer>
+  <div id="toast" class="toast" role="status"></div>
+</body></html>
