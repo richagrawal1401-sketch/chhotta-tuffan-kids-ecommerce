@@ -1,2 +1,2 @@
 # chhotta-tuffan-kids-ecommerce
-Kids E-Commerce Website for children's clothing, toys, and baby products with a colourful, user-friendly shopping experience.
+Chhota Toofan, a online shopping platform designed to simplify parenting, bringing everything your litle ones needs straight to your doorstep. 
